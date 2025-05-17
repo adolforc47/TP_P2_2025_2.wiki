@@ -2,7 +2,7 @@
 
 Un administrador del gimnasio registra un nuevo registra un nuevo usuario, crea una rutina con sus respectivos ejercicios y la asigna al usuario así commo al entrenador. Al final, se imprime un resumen de asignaciones para verificar el proceso.
 
-## Actores principales
+## 👥 Actores principales
 
 - **Administrador del gimnasio: Gestiona usuarios, entrenadores y rutinas.**
 
