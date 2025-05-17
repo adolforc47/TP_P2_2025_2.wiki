@@ -8,7 +8,7 @@ Un administrador del gimnasio registra un nuevo registra un nuevo usuario, crea 
 
 - **Entrenador: Tiene un registro y una especialidad (cardio, fuerza, etc.), puede tener usuarios asignados.**
 
-- **Usuario del gimnasio: Persona registrada que sigue una rutina personaliza.
+- **Usuario del gimnasio: Persona registrada que sigue una rutina personaliza.**
 
 ## Problema a solucionar:
 
